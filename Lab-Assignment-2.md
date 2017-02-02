@@ -15,4 +15,5 @@ Navigation: ![](https://github.com/VamshiRajarikam/ASE/blob/master/documentation
 
 Weather: ![](https://github.com/VamshiRajarikam/ASE/blob/master/documentation/LabAssignment2/1.png)
 
-Jslint: ![](https://github.com/VamshiRajarikam/ASE/blob/master/documentation/LabAssignment2/Jslint.pdf)
+Jslint: ![](https://github.com/VamshiRajarikam/ASE/blob/master/documentation/LabAssignment2/00001.jpg)
+        ![](https://github.com/VamshiRajarikam/ASE/blob/master/documentation/LabAssignment2/00002.jpg)

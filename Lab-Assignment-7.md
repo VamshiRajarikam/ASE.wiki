@@ -1,3 +1,4 @@
+# Food App
 Created an Online food purchasing app. 
 
 Login page consists of email and password attributes need to enter to access the app. A forgot password option (non-functional). Provided facebook authentication to login using the facebook login details. Provided a tab for signup.

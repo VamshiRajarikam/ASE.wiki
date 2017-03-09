@@ -1,5 +1,9 @@
 # Food App
+
+ 
 Created an Online food purchasing app. 
+
+Functionality: Full food purchasing app, Facebook authentication, Firebase, Login, signup.
 
 Login page consists of email and password attributes need to enter to access the app. A forgot password option (non-functional). Provided facebook authentication to login using the facebook login details. Provided a tab for signup.
 ![](https://github.com/VamshiRajarikam/ASE/blob/master/Lab%20Assignment%207/documentation/loginpage.png)
